@@ -5,3 +5,9 @@
 ---
 
 #### No public key: Key with id: (adff18d60abf0188) was not able to be located on http://keys.gnupg.net:11371/;. Upload your public key and try the operation again.
+
+OpenPGP Public Key Server
+ * http://keys.gnupg.net:11371/
+ * http://pgp.mit.edu/
+ * https://hkps.pool.sks-keyservers.net/
+ * http://keyserver.ubuntu.com/
