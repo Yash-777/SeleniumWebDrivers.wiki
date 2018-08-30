@@ -1,4 +1,8 @@
-[Working with PGP Signatures](https://central.sonatype.org/pages/working-with-pgp-signatures.html)
+#### Working with [PGP Signatures](https://central.sonatype.org/pages/working-with-pgp-signatures.html) <sup>[Maven basics](https://opensource.ncsa.illinois.edu/confluence/display/~lambert8/Maven)</sup>
+
+> [How to config GPG and sign artifact with it](https://github.com/sevntu-checkstyle/dsm-maven-plugin/wiki/How-to-config-GPG-and-sign-artifact-with-it)
+
+---
 
 **Sign Files with GPG/PGP** « [GnuPG binary releases](https://www.gnupg.org/download/l)
 <br />All files deployed need to be signed with GPG/PGP and a .asc file containing the signature must be included for each file. 
@@ -65,6 +69,26 @@ sub   rsa2048 2018-08-29 [E] [expires: 2020-08-28]
 
 > gpg: key **ADFF18D60ABF0188** marked as ultimately trusted
 
+Distributing Your Public Key
+
+```cmd
+C:\Users\yashwanth.m>gpg --keyserver hkp://pool.sks-keyservers.net --send-keys ADFF18D60ABF0188
+gpg: sending key ADFF18D60ABF0188 to hkp://pool.sks-keyservers.net
+
+C:\Users\yashwanth.m>gpg --keyserver hkp://pool.sks-keyservers.net --recv-keys ADFF18D60ABF0188
+gpg: key ADFF18D60ABF0188: "Yashwanth <yashwanth.merugu@gmail.com>" not changed
+gpg: Total number processed: 1
+gpg:              unchanged: 1
+
+C:\Users\yashwanth.m>gpg --keyserver hkp://keyserver.ubuntu.com --send-keys ADFF18D60ABF0188
+gpg: sending key ADFF18D60ABF0188 to hkp://keyserver.ubuntu.com
+
+C:\Users\yashwanth.m>gpg --keyserver hkp://keyserver.ubuntu.com --recv-keys ADFF18D60ABF0188
+gpg: key ADFF18D60ABF0188: "Yashwanth <yashwanth.merugu@gmail.com>" not changed
+gpg: Total number processed: 1
+gpg:              unchanged: 1
+```
+
 ```
 C:\Users\yashwanth.m>gpg --full-generate-key
 gpg (GnuPG) 2.2.8; Copyright (C) 2018 Free Software Foundation, Inc.
@@ -124,6 +148,19 @@ sub   rsa2048 2018-08-29 [E] [expires: 2019-06-25]
 
 > gpg: key **5CCCC5D3EC5FFA5B** marked as ultimately trusted
 
+Distributing Your Public Key
+
+```cmd
+C:\Users\yashwanth.m>gpg --keyserver hkp://pool.sks-keyservers.net --send-keys 5CCCC5D3EC5FFA5B
+gpg: sending key 5CCCC5D3EC5FFA5B to hkp://pool.sks-keyservers.net
+
+C:\Users\yashwanth.m>gpg --keyserver hkp://pool.sks-keyservers.net --recv-keys 5CCCC5D3EC5FFA5B
+gpg: key 5CCCC5D3EC5FFA5B: "Yashwanth (GPG Secrect key data.) <yashwanth.merugu@gmail.com>" not changed
+gpg: Total number processed: 1
+gpg:              unchanged: 1
+```
+
+---
 
 > The passphrase is an extra level of protection.
 
@@ -172,3 +209,6 @@ gpg: Total number processed: 1
 gpg:               imported: 1
 ```
 
+----
+
+ * [GPG Configuration files](https://www.gnupg.org/documentation/manuals/gnupg/GPG-Configuration.html)
