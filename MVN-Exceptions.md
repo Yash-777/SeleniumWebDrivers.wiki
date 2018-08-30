@@ -1,3 +1,15 @@
+Central Repository URLs:
+> * https://oss.sonatype.org/content/repositories/snapshots
+> * 
+
+
+SonaType Issues:
+
+ * [[ERROR] Remote staging finished with a failure: Staging rules failure!](https://issues.sonatype.org/browse/OSSRH-33909)
+ * [Cannot release the new code. Blocking by Event: Failed: Repository Writable](https://issues.sonatype.org/browse/OSSRH-34782)
+
+---
+
 #### Nexus connection problem to URL [https://oss.sonatype.org/ ]: 401 - Unauthorized
 
 [JIRA Issue](https://issues.sonatype.org/browse/OSSRH-33456?focusedCommentId=424699&page=com.atlassian.jira.plugin.system.issuetabpanels%3Acomment-tabpanel#comment-424699) One thing to check is if you have any special characters in your password that might need to be escaped in your settings.xml. One way to see if that's the problem is to temporarily change your password to a simpler one.
