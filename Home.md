@@ -1,3 +1,13 @@
+```
+https://oss.sonatype.org/content/repositories/snapshots/<groupId>/<artifactId>
+    /<version>/<artifactId>-<version>-<inceptionYear.Month.Date>.TimeZone.pom
+    
+https://oss.sonatype.org/content/repositories/snapshots/io/github/Yash-777/SeleniumWebDrivers
+	/1.0.0-SNAPSHOT/SeleniumWebDrivers-1.0.0-20180830.125735-1.pom
+```
+
+----
+
 Cloud Driver URL Formats «
 	http://selenium-release.storage.googleapis.com/
 		2.39/IEDriverServer_Win32_2.39.0.zip
