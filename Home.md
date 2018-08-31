@@ -4,6 +4,18 @@ https://oss.sonatype.org/content/repositories/snapshots/<groupId>/<artifactId>
     
 https://oss.sonatype.org/content/repositories/snapshots/io/github/Yash-777/SeleniumWebDrivers
 	/1.0.0-SNAPSHOT/SeleniumWebDrivers-1.0.0-20180830.125735-1.pom
+
+------------
+
+    <dependency>
+      <groupId>io.github.Yash-777</groupId>
+      <artifactId>SeleniumWebDrivers</artifactId>
+      <version>1.0.0-SNAPSHOT</version>
+        <!--
+        <scope>system</scope>
+        <systemPath>${project.basedir}/lib/SeleniumWebDrivers.jar</systemPath>
+        -->
+    </dependency>
 ```
 
 ----
